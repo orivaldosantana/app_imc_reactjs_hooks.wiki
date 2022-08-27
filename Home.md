@@ -1,0 +1,21 @@
+# Aplicativo IMC
+
+Este aplicativo foi desenvolvido para demonstrar a aplicação de alguns conceitos de ReactJS para construir um aplicativo que calcula o Índice de Massa Corporal (IMC). 
+
+## Estrutura do Aplicativo
+
+Organização dos componentes do aplicativo. 
+
+Principal:
+- Um Display: recebe o resultado do cálculo do IMC
+  Pode usar uma função local passada para o componente formulário para 
+  atualizar o estado a ser apresentado no display 
+- Um Formulário: coleta os dados digitados pelo usuário 
+  Possui entrada para a massa e a altura; 
+- Um cabeçalho: apenas para exibir nome do Aplicativo. 
+
+Considerações: 
+- Usar o evento _onChange_ para atualizar os dados do formulário 
+- Conectar a função que trata do evento _onClick_ com a função presente no APP principal que atualizar o display 
+
+
