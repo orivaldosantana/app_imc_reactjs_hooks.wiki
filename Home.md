@@ -19,3 +19,6 @@ Considerações:
 - Conectar a função que trata do evento _onClick_ com a função presente no APP principal que atualizar o display 
 
 
+# Referências 
+- [_Full Modern React Tutorial_ de _The Net Ninja_](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d)
+- [_HTML & CSS Crash Course Tutorial_ de _The Net Ninja_](https://www.youtube.com/playlist?list=PL4cUxeGkcC9ivBf_eKCPIAYXWzLlPAm6G)
