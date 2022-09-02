@@ -18,6 +18,13 @@ Considerações:
 - Usar o evento _onChange_ para atualizar os dados do formulário 
 - Conectar a função que trata do evento _onClick_ com a função presente no APP principal que atualizar o display 
 
+## Vídeos 
+* Criando o componente cabeçalho
+* Formulário básico e CSS
+* Acessando dados do formulário com _useState (Hook)_
+
+Pendentes: 
+* Acessando dados de um componente filho 
 
 # Referências 
 - [_Full Modern React Tutorial_ de _The Net Ninja_](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d)
