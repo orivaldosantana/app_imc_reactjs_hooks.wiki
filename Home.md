@@ -19,9 +19,15 @@ Considerações:
 - Conectar a função que trata do evento _onClick_ com a função presente no APP principal que atualizar o display 
 
 ## Vídeos 
-* Criando o componente cabeçalho
-* Formulário básico e CSS
-* Acessando dados do formulário com _useState (Hook)_
+* Criando o componente cabeçalho do IMC - https://youtu.be/FFoncwI3rQw
+* Construindo o básico do formulário com JSX e CSS - https://youtu.be/lcg9sAKxrlQ
+* Acessando os campos de um formulário com _useState (Hook)_ https://youtu.be/BPiWdRVbgKA
+* Função para manipular os dados do formulário e realizar o cálculo do IMC - https://youtu.be/3szh3QVxM5Q
+* Recebendo o valor do IMC do componente filho - https://youtu.be/_Q8FMAcD-54
+* Concluindo o APP IMC com um componente _Display_ para melhorar a visualização 
+
+Mais informações em: https://github.com/orivaldosantana/app_imc_reactjs_hooks/wiki 
+Código: https://github.com/orivaldosantana/app_imc_reactjs_hooks/tree/YouTube/app-imc/src
 
 Pendentes: 
 * Acessando dados de um componente filho 
