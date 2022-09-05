@@ -26,8 +26,6 @@ Considerações:
 * Recebendo o valor do IMC do componente filho - https://youtu.be/_Q8FMAcD-54
 * Concluindo o APP IMC com um componente _Display_ para melhorar a visualização 
 
-Mais informações em: https://github.com/orivaldosantana/app_imc_reactjs_hooks/wiki 
-Código: https://github.com/orivaldosantana/app_imc_reactjs_hooks/tree/YouTube/app-imc/src
 
 Pendentes: 
 * Acessando dados de um componente filho 
