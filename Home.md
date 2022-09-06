@@ -28,9 +28,6 @@ Considerações:
 * Concluindo o APP IMC com um componente _Display_ para melhorar a visualização - https://youtu.be/gi5CNiqf0Gk
 
 
-Pendentes: 
-* Acessando dados de um componente filho 
-
 # Referências 
 - [_Full Modern React Tutorial_ de _The Net Ninja_](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d)
 - [_HTML & CSS Crash Course Tutorial_ de _The Net Ninja_](https://www.youtube.com/playlist?list=PL4cUxeGkcC9ivBf_eKCPIAYXWzLlPAm6G)
