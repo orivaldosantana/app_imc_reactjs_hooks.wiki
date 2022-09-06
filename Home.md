@@ -31,4 +31,4 @@ Considerações:
 # Referências 
 - [_Full Modern React Tutorial_ de _The Net Ninja_](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d)
 - [_HTML & CSS Crash Course Tutorial_ de _The Net Ninja_](https://www.youtube.com/playlist?list=PL4cUxeGkcC9ivBf_eKCPIAYXWzLlPAm6G)
-- [Código Fonte deste Projeto](Código: https://github.com/orivaldosantana/app_imc_reactjs_hooks/tree/YouTube/app-imc/src) 
+- [Código Fonte deste Projeto](https://github.com/orivaldosantana/app_imc_reactjs_hooks/tree/YouTube/app-imc/src) 
